@@ -1,23 +1,25 @@
-first_num = int(input("Enter first number: "))
-second_num = int(input("Enter second number: "))
-third_num = int(input("Enter third number: "))
+first_num = int(input("please enter first number: "))
+second_num = int(input("please enter second number: "))
+third_num = int(input("please enter third number: "))
 
-# count up the numbers of evenr or odd
+# count up the numbers of even or odd
 even_count = 0
 odd_count = 0
 
 if first_num % 2 == 0:
-    even_count += even_count
-else :
-    odd_count += odd_count
-if second_num % 2 == 0:
-    even_count += even_count
-elif second_num % 2 == 0:
-   odd_count += odd_count
-if third_num % 2 == 0:
-   even_count += even_count
-elif third_num % 2 == 0:
-    odd_count += odd_count
+    even_count = even_count + 1
+else:
+    odd_count += 1
 
-print(f"Even number: {even_count}")
-print(f"Odd number: {odd_count}")
+if second_num % 2 == 0:
+    even_count += 1
+else:
+    odd_count += 1
+
+if third_num % 2 == 0:
+    even_count += 1
+else:
+    odd_count += 1
+
+print(f"Even numbers count: {even_count}")
+print(f"Odd numbers count: {odd_count}")
